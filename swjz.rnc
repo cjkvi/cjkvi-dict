@@ -7,7 +7,7 @@ volumes = element volumes {
   preface,
   element catalogs {
     element catalogtitle {text},
-    (element volume_num {text}, 
+    (element volume_num {text},
       element chaptertitle {attribute href {text}, text}+)+,
     element endcatalogtitle {text_note}
   },
@@ -17,7 +17,7 @@ volumes = element volumes {
 }
 
 preface = element preface {
-  (element prefacetitle {text}, 
+  (element prefacetitle {text},
    element content {text_note} )+
 }
 
@@ -50,15 +50,16 @@ shuowen2 = element shuowen2 {
 }
 
 
-pict_text = ( 
+pict_text = (
   text |
   element img {attribute src {text}, text}
 )
 
 shuowen = element shuowen {
   (element wordhead {
-    attribute id {text}?, 
-    attribute img {text}?, 
+    attribute id {text}?,
+    attribute img {text}?,
+    attribute han {text}?,
     pict_text
   },
     text_note2?)+
