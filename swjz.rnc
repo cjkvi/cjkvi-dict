@@ -43,16 +43,17 @@ shuowen2 = element shuowen2 {
   element section {
     element section_num {text},
     element part_word {
-      element wordhead {pict_text},
+      element wordhead {
+        attribute han {text}?,
+        pict_text
+      },
       text_note?
     }+
   }*
 }
 
-
 pict_text = (
-  text |
-  element img {attribute src {text}, text}
+  xsd:string { pattern = "[𽀀-𿰿]" }
 )
 
 shuowen = element shuowen {
