@@ -53,7 +53,8 @@ shuowen2 = element shuowen2 {
 }
 
 pict_text = (
-  xsd:string { pattern = "[𽀀-𿰿]" }
+  # xsd:string { pattern = "[𽀀-𿰿]" }
+  text
 )
 
 shuowen = element shuowen {
